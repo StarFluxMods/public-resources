@@ -1,0 +1,192 @@
+%MODNAME% - License
+Copyright (c) %YEAR% %AUTHOR%. All rights reserved.
+Contact: licensing@starfluxgames.com
+
+This license covers %MODNAME% ("the mod"), including all
+of its code and assets. "The author" means the copyright holder named above.
+
+This is not an open source license. In short:
+
+  * You may play the mod, read its code, and change it for yourself.
+
+  * You may make and publish your own mods that patch or work with this one.
+
+  * You may not reuse or pass on any of the author's code or assets.
+
+  * Some assets belong to other people and are used with their permission. That
+    permission does not extend to you.
+
+The sections below are the actual terms. What matters is what a thing is, not
+which file it is in: a script inside a Unity project is code, and an image
+embedded in a .dll is an asset.
+
+
+1. USING THE MOD
+
+  You may use the mod in-game for any purpose, including in videos, streams,
+  and other content you monetise.
+
+  To play together, each player gets the mod from where the author published it.
+
+  You may add the mod to a Steam Workshop collection, or link to it anywhere.
+  Collections and links send people to the author's own copy, so they do not
+  count as copying or redistributing the mod.
+
+
+2. CODE
+
+  This section covers all of the mod's code, compiled or source, except any
+  third-party code identified in the credits or notices shipped with the mod.
+  That code stays under its own license.
+
+  YOU MAY:
+
+    * Decompile, disassemble, and otherwise inspect the code to read and
+      understand how it works.
+
+    * Modify the code, recompile it, and use the result yourself.
+
+    * Quote short excerpts when reporting a bug, asking for support, or
+      proposing a change to the author.
+
+    * Send your changes to the author privately, in any form, at any length.
+      Section 8 covers what the author may do with them.
+
+  YOU MAY NOT:
+
+    * Distribute, publish, upload, or otherwise make available any copy of the
+      code, modified or unmodified, in whole or in part, as source or compiled,
+      free or paid. This includes passing copies to people directly,
+      reuploading to the Steam Workshop or any other mod host, bundling it into
+      a modpack, and mirroring it for download.
+
+    * Copy any of the code into another mod or project that you distribute.
+
+
+3. ASSETS MADE BY THE AUTHOR
+
+  This section covers the art, audio, models, text, and other media in the mod
+  that the author created.
+
+  YOU MAY NOT:
+
+    * Extract, unpack, convert, or otherwise separate them from the mod.
+
+    * Reuse, republish, or redistribute them, modified or unmodified, in any
+      other project, mod, modpack, or asset pack.
+
+    * Pass them to other people in any form.
+
+    * Train machine learning models on them.
+
+
+4. MODS THAT PATCH OR WORK WITH THIS ONE
+
+  You may make and publish your own mod that patches, extends, or is compatible
+  with this one, as long as:
+
+    * It contains none of the author's code or assets, original or modified.
+
+    * Players must get this mod separately, from where the author published it.
+      Your mod must not include it or a replacement copy of it.
+
+    * You do not present your mod as made or endorsed by the author.
+
+  Your mod may change how this one behaves while the game is running, for
+  example with Harmony patches. It may also link to this mod's .dll files and
+  refer to its classes, methods, fields, and assets by name. None of that counts
+  as copying under this license.
+
+  A modified .dll, or a patch file or diff that contains the author's code, is
+  not covered by this section and may not be distributed.
+
+
+5. ASSETS OWNED BY OTHERS
+
+  The mod may also contain assets that do not belong to the author. These
+  include assets from the game the mod is made for, and assets made by other
+  creators. They belong to their respective owners.
+
+  The author uses these assets with permission. That permission does not extend
+  to you, and the author cannot license these assets to you. Nothing in this
+  license grants you any right to them or changes the terms their owners set.
+  For any use beyond playing the mod, you need permission from the owner.
+
+
+6. IF YOU CANNOT TELL WHO OWNS AN ASSET
+
+  The assets are bundled together, and a file may not show who owns it. Do not
+  assume that an asset is free to use because it is unmarked. Unless you know
+  who owns it and have their permission, leave it in the mod.
+
+
+7. NOTICES AND CREDITS
+
+  Do not remove or alter this license, the copyright notice, or any credit or
+  third-party notice in any copy of the mod, including one you modify for
+  yourself.
+
+
+8. CHANGES YOU SEND TO THE AUTHOR
+
+  This section covers any fix, code, asset, or suggestion you send to the author
+  for use in the mod ("a contribution").
+
+  You keep any copyright you own in a contribution. By sending it, you give the
+  author a permanent, irrevocable, worldwide, royalty-free, transferable right
+  to use, copy, modify, publish, distribute, sell, and sublicense it, in this
+  mod or anything else, for any purpose, as freely as if the author had made it.
+
+  The author does not have to use a contribution, pay you, or credit you. You
+  consent to the author using and changing it without naming you.
+
+  Only send work that you made yourself or have the right to share on these
+  terms. If any part of it is someone else's, say so when you send it.
+
+  Sending a contribution does not give you any rights in the mod beyond those in
+  this license.
+
+
+9. PERMISSION
+
+  Written permission from the author can lift any restriction on the author's
+  own code and assets. The author cannot give permission for anything in
+  section 5, or for third-party code.
+
+  To ask, email licensing@starfluxgames.com. Permission counts only when given
+  in writing. No reply is not approval.
+
+  All rights not expressly granted here are reserved.
+
+
+10. STEAM
+
+  If the mod is distributed through the Steam Workshop, nothing in this license
+  limits any rights that the Steam Subscriber Agreement gives to Valve or to
+  Steam users.
+
+
+11. ENDING
+
+  If you break these terms, the permissions this license grants you end
+  automatically.
+
+
+12. NO AFFILIATION
+
+  This mod is unofficial. Unless stated otherwise, it is not endorsed by,
+  sponsored by, or affiliated with the developer or publisher of the game it is
+  made for. The game's names and logos are trademarks of their owners.
+
+
+13. NO WARRANTY
+
+  TO THE EXTENT THE LAW ALLOWS, THE MOD, INCLUDING ITS CODE AND ASSETS, IS
+  PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+  BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+  PURPOSE AND NONINFRINGEMENT. TO THE SAME EXTENT, THE AUTHOR IS NOT LIABLE FOR
+  ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+  ARISING FROM OR IN CONNECTION WITH THE MOD OR ITS USE.
+
+  Nothing in this license excludes rights you have under consumer law that
+  cannot be excluded.
